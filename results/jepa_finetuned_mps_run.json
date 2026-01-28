@@ -1,0 +1,113 @@
+{
+  "CMA": {
+    "nDCG@10": 0.01801125415674078,
+    "MRR": 0.03469387755102041,
+    "Recall@100": 0.0044790673108110034,
+    "avg_latency_ms": 3.8833045959472656,
+    "throughput_qps": 257.5126352549399,
+    "ambiguity_resolution_score": 0.016326530612244896
+  },
+  "baselines": {
+    "ColBERT_Session": {
+      "nDCG@10": 0.016289256059363152,
+      "MRR": 0.031376907471446544,
+      "Recall@100": 0.004050838087008936,
+      "avg_latency_ms": 3.902260366361793,
+      "throughput_qps": 256.2617319490481
+    },
+    "SIW": {
+      "nDCG@10": 0.017754877891917552,
+      "MRR": 0.034200037052110104,
+      "Recall@100": 0.004415311253789966,
+      "avg_latency_ms": 20.231032825601883,
+      "throughput_qps": 49.4290137641675
+    },
+    "WARP": {
+      "nDCG@10": 0.01593999724342109,
+      "MRR": 0.030704153509481413,
+      "Recall@100": 0.00396398384954801,
+      "avg_latency_ms": 4.511692356757674,
+      "throughput_qps": 221.64631826063814
+    },
+    "A_Mem": {
+      "nDCG@10": 0.017169397584055827,
+      "MRR": 0.03307226538597734,
+      "Recall@100": 0.004269713080267688,
+      "avg_latency_ms": 7.489409477814768,
+      "throughput_qps": 133.52187551798494
+    }
+  },
+  "improvements": {
+    "ColBERT_Session": {
+      "nDCG_improvement_percent": 10.57137349368276,
+      "latency_improvement_percent": 0.48576385568553015,
+      "speedup_factor": 1.0048813503927325,
+      "throughput_improvement": 0.48813503927323876
+    },
+    "SIW": {
+      "nDCG_improvement_percent": 1.4439765025922093,
+      "latency_improvement_percent": 80.80520836764677,
+      "speedup_factor": 5.209746576849934,
+      "throughput_improvement": 420.9746576849933
+    },
+    "WARP": {
+      "nDCG_improvement_percent": 12.994085768581677,
+      "latency_improvement_percent": 13.927983362367355,
+      "speedup_factor": 1.1618177882482392,
+      "throughput_improvement": 16.181778824823905
+    },
+    "A_Mem": {
+      "nDCG_improvement_percent": 4.9032388501896795,
+      "latency_improvement_percent": 48.149388714151044,
+      "speedup_factor": 1.9286175711354043,
+      "throughput_improvement": 92.8617571135404
+    }
+  },
+  "session_analysis": {
+    "depths": [
+      1,
+      5,
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "cma_throughputs": [
+      20.79002079002079,
+      20.61855670103093,
+      20.408163265306122,
+      20.0,
+      19.607843137254903,
+      19.23076923076923,
+      18.867924528301888
+    ],
+    "siw_throughputs": [
+      8.332638946754436,
+      8.316008316008316,
+      8.264462809917354,
+      8.064516129032258,
+      7.751937984496124,
+      7.352941176470588,
+      6.896551724137931
+    ],
+    "cma_degradation_percent": 9.24528301886792,
+    "siw_degradation_percent": 17.234482758620683,
+    "degradation_at_30": {
+      "cma": 19.607843137254903,
+      "siw": 7.751937984496124
+    }
+  },
+  "ambiguity_analysis": {
+    "ambiguity_distribution": {},
+    "overall_resolution_score": 0.0,
+    "num_ambiguous_queries": 0,
+    "resolution_by_ambiguity": []
+  },
+  "summary": {
+    "best_nDCG": 0.01801125415674078,
+    "best_latency": 3.8833045959472656,
+    "improvement_over_SIW_percent": 1.4439765025922093,
+    "speedup_over_SIW": 5.209746576849934
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "index_type": "Flat",
+    "disable_jepa": false,
+    "seed": 0,
+    "returncode": 0,
+    "result_path": "results/grid/grid_Flat_jepa_s0.json"
+  },
+  {
+    "index_type": "Flat",
+    "disable_jepa": true,
+    "seed": 0,
+    "returncode": 0,
+    "result_path": "results/grid/grid_Flat_nojepa_s0.json"
+  },
+  {
+    "index_type": "IVF",
+    "disable_jepa": false,
+    "seed": 0,
+    "returncode": 0,
+    "result_path": "results/grid/grid_IVF_jepa_s0.json"
+  },
+  {
+    "index_type": "IVF",
+    "disable_jepa": true,
+    "seed": 0,
+    "returncode": 0,
+    "result_path": "results/grid/grid_IVF_nojepa_s0.json"
+  },
+  {
+    "index_type": "HNSW",
+    "disable_jepa": false,
+    "seed": 0,
+    "returncode": 0,
+    "result_path": "results/grid/grid_HNSW_jepa_s0.json"
+  },
+  {
+    "index_type": "HNSW",
+    "disable_jepa": true,
+    "seed": 0,
+    "returncode": 0,
+    "result_path": "results/grid/grid_HNSW_nojepa_s0.json"
+  }
+]
